@@ -1,0 +1,92 @@
+[
+ {
+  "name": "Celestial_Sakura.mp4",
+  "decoded": 600,
+  "offset_samples": [
+   0,
+   0,
+   0
+  ],
+  "cuts": [
+   6.667
+  ],
+  "frozen": 0
+ },
+ {
+  "name": "Event_Horizon.mp4",
+  "decoded": 600,
+  "offset_samples": [
+   0,
+   0,
+   0
+  ],
+  "cuts": [
+   6.667
+  ],
+  "frozen": 0
+ },
+ {
+  "name": "Solar_Inferno.mp4",
+  "decoded": 600,
+  "offset_samples": [
+   0,
+   0,
+   0
+  ],
+  "cuts": [
+   6.667
+  ],
+  "frozen": 0
+ },
+ {
+  "name": "Stellar_Resonance.mp4",
+  "decoded": 4800,
+  "offset_samples": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cuts": [
+   10.0,
+   17.5,
+   25.0,
+   35.0,
+   41.667,
+   48.333,
+   55.0,
+   62.5,
+   70.0
+  ],
+  "frozen": 2
+ },
+ {
+  "name": "Violet_Singularity.mp4",
+  "decoded": 600,
+  "offset_samples": [
+   0,
+   0,
+   0
+  ],
+  "cuts": [
+   6.667
+  ],
+  "frozen": 0
+ }
+]

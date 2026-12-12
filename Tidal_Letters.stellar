@@ -1,0 +1,37 @@
+{
+  "audio": "music/demo.wav",
+  "params": {
+    "theme": 0,
+    "quality": 3,
+    "scene": 0,
+    "primary": "#37bbff",
+    "secondary": "#ffbe89",
+    "size": 1,
+    "spin": 1,
+    "rings": 4,
+    "tilt": 15,
+    "count": 300000,
+    "speed": 1,
+    "trail": 1,
+    "nebula": 1,
+    "bloom": 1,
+    "exposure": 1,
+    "bass": 1,
+    "mid": 1,
+    "high": 1,
+    "beat": 1,
+    "camera": 1,
+    "cuts": 1,
+    "range": 1,
+    "seed": 42,
+    "title": true
+  },
+  "settings": [
+    1,
+    0,
+    2,
+    0,
+    40
+  ],
+  "time": 12.0
+}
